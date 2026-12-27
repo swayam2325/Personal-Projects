@@ -1,0 +1,404 @@
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\Content\alien.xnb
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\Content\File.xnb
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\project test.exe
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\project test.deps.json
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\project test.runtimeconfig.json
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\project test.pdb
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\MonoGame.Framework.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\NVorbis.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\android-arm\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\android-arm64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\android-x64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\android-x86\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\ios-arm64\native\libopenal.a
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\linux-arm64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libopenal.dylib
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\openal.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\mgcb.tool.restore
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.csproj.AssemblyReference.cache
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.GeneratedMSBuildEditorConfig.editorconfig
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.AssemblyInfoInputs.cache
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.AssemblyInfo.cs
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.csproj.CoreCompileInputs.cache
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.sourcelink.json
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project .66BB964D.Up2Date
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\refint\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.pdb
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\project test.genruntimeconfig.cache
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\obj\Debug\net8.0\ref\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets.xnb
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets_GB.xnb
+D:\Profiles\aas5870\Documents\GitHub\igme106-2255-ind-aas5870\PEs\project test\project test\bin\Debug\net8.0\Content\house.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets_GB.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\alien.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\File.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\house.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.exe
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.deps.json
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.runtimeconfig.json
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.pdb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\MonoGame.Framework.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\NVorbis.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-arm\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-arm64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-x64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-x86\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\ios-arm64\native\libopenal.a
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-arm64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libopenal.dylib
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\openal.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\mgcb.tool.restore
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.csproj.AssemblyReference.cache
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.GeneratedMSBuildEditorConfig.editorconfig
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.AssemblyInfoInputs.cache
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.AssemblyInfo.cs
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.csproj.CoreCompileInputs.cache
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project .66BB964D.Up2Date
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\refint\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.pdb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.genruntimeconfig.cache
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\ref\project test.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\house.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets_GB.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\alien.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\File.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\profiles.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.exe
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.deps.json
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.runtimeconfig.json
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.pdb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\MonoGame.Framework.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\NVorbis.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-arm\native\libopenal.so
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-x64\native\libopenal.so
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-x86\native\libopenal.so
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libopenal.dylib
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\openal.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\mgcb.tool.restore
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.csproj.AssemblyReference.cache
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.AssemblyInfoInputs.cache
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.AssemblyInfo.cs
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.csproj.CoreCompileInputs.cache
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.sourcelink.json
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project .66BB964D.Up2Date
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\refint\project test.dll
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.pdb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.genruntimeconfig.cache
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\ref\project test.dll
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\profiles.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.sourcelink.json
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\title.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\tex.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\title2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\hands.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\table.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\hands.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\table.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\tex.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\title.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\title2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\bleed.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\cardsprites (2).xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\cardsprites (3).xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\bleed.xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\cardsprites (2).xnb
+D:\Profiles\aas5870\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\cardsprites (3).xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\house.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets_GB.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\alien.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\bleed.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\cardsprites (2).xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\cardsprites (3).xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\File.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\hands.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\profiles.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\table.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\tex.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\title.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\title2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.exe
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.deps.json
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.runtimeconfig.json
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\project test.pdb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\MonoGame.Framework.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\NVorbis.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-arm\native\libopenal.so
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-x64\native\libopenal.so
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\android-x86\native\libopenal.so
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libopenal.dylib
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\openal.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\mgcb.tool.restore
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.csproj.AssemblyReference.cache
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.AssemblyInfoInputs.cache
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.AssemblyInfo.cs
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.csproj.CoreCompileInputs.cache
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.sourcelink.json
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project .66BB964D.Up2Date
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\refint\project test.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.pdb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\project test.genruntimeconfig.cache
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\obj\Debug\net8.0\ref\project test.dll
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Guy.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Guy.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Floor.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Floor.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_4.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_5.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_6.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_4.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_5.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_6.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_4.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_5.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_6.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_7.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_8.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_9.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_4.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_5.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_6.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_7.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_4.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_5.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_6.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_7.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_8.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_10.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_4.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_5.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_6.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_7.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_8.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_9.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_1.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_2.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_3.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_4.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_5.xnb
+C:\Users\arosm\OneDrive\Documents\Github\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_Intermission.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_4.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_5.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_6.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_4.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_5.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_6.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_4.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_5.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_6.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_7.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_8.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_9.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_4.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_5.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_6.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_7.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_4.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_5.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_6.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_7.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_8.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_10.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_4.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_5.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_6.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_7.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_8.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_9.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_1.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_2.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_3.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_4.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_5.xnb
+C:\Users\alena\Documents\GitHub\Let-s-Go-Gambling\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_Intermission.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\house.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\8BitDeckAssets_GB.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\alien.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\bleed.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\cardsprites (2).xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\cardsprites (3).xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_0_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_4.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_5.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_1_6.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_4.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_5.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_2_6.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_4.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_5.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_6.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_7.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_8.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_3_9.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_4.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_5.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_6.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_4_7.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_4.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_5.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_6.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_7.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_7_8.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_10.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_4.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_5.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_6.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_7.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_8.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_8_9.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_1.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_3.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_4.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_9_5.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Cutscenes\Cutscene_Intermission.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\File.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Floor.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\Guy.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\hands.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\profiles.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\table.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\tex.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\title.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\Content\title2.xnb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\project test.exe
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\project test.deps.json
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\project test.runtimeconfig.json
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\project test.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\project test.pdb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\MonoGame.Framework.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\NVorbis.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\android-arm\native\libopenal.so
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\android-x64\native\libopenal.so
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\android-x86\native\libopenal.so
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libopenal.dylib
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\win-arm64\native\openal.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\openal.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\win-arm64\native\SDL2.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\mgcb.tool.restore
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.csproj.AssemblyReference.cache
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.AssemblyInfoInputs.cache
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.AssemblyInfo.cs
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.csproj.CoreCompileInputs.cache
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project .66BB964D.Up2Date
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\refint\project test.dll
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.pdb
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\project test.genruntimeconfig.cache
+C:\Users\swaya\Downloads\Let-s-Go-Gambling-main (3)\Let-s-Go-Gambling-main\project test\project test\obj\Debug\net8.0\ref\project test.dll

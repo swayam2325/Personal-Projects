@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/8BitDeckAssets_GB.png</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/8BitDeckAssets.png</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/alien.png</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/bleed.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/cardsprites (2).PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/cardsprites (3).PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_0_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_0_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_0_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_1_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_1_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_1_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_1_4.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_1_5.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_1_6.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_2_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_2_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_2_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_2_4.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_2_5.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_2_6.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_4.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_5.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_6.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_7.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_8.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_3_9.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_4_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_4_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_4_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_4_4.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_4_5.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_4_6.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_4_7.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_4.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_5.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_6.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_7.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_7_8.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_10.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_4.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_5.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_6.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_7.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_8.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_8_9.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_9_1.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_9_2.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_9_3.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_9_4.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_9_5.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Cutscenes/Cutscene_Intermission.png</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/File.spritefont</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Floor.png</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/Guy.png</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/hands.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/profiles.jpg</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/table.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/tex.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/title.PNG</File>
+    <File>C:/Users/swaya/Downloads/Let-s-Go-Gambling-main (3)/Let-s-Go-Gambling-main/project test/project test/Content/title2.PNG</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

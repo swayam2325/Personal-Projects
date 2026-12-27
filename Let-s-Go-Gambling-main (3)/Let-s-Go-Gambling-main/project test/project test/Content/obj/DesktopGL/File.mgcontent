@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/arosm/OneDrive/Documents/Github/Let-s-Go-Gambling/project test/project test/Content/File.spritefont</SourceFile>
+  <SourceTime>2026-04-07T20:07:51.188095-04:00</SourceTime>
+  <DestFile>C:/Users/arosm/OneDrive/Documents/Github/Let-s-Go-Gambling/project test/project test/Content/bin/DesktopGL/File.xnb</DestFile>
+  <DestTime>2026-04-30T20:01:39.1438409-04:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2025-06-02T06:31:02-04:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2025-06-02T06:31:02-04:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
